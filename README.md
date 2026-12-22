@@ -1,7 +1,5 @@
 # Win Autopilot Import Tool (WinAutopilotImport)
 
-[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
-
 <!-- ABOUT THE PROJECT -->
 Have you ever tried to explain the Windows Autopilot device import process to any customer?
 With this application, you can provide your customers with an simple GUI to import their devices into Microsoft Intune to register them with Windows Autopilot.<br/><br/>
